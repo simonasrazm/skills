@@ -37,9 +37,30 @@ Requester → operations intake → approval
 
 Decision: the recorded delegation policy replaces the previous all-requests policy; link the real records and explain the scope. Do not invent a threshold or authorization from this example.
 
-## An action that matters
+## A proposed change with a material risk
 
-“Owner decision needed: this change removes the old recovery route. Confirm the replacement recovery procedure before proceeding.” Include the actual affected scope and decisive evidence. Reversibility labels alone would not explain the action; a costly but reversible operation can also need attention.
+The shared schedule permission change is proposed, not applied.
+
+```diff
+- Operations and support can edit the shared schedule.
++ Only operations can edit it; support keeps read access.
+```
+
+**Risk**
+
+**Consequence**  
+Support would lose the ability to correct urgent schedule errors directly.
+
+**Blast radius**  
+Support users of the shared schedule; operations editing and support viewing remain available.
+
+**Before proceeding**  
+The schedule owner must confirm who handles urgent corrections before edit access is removed.
+
+**Recovery**  
+Restoring the previous permission could restore access, but that rollback has not been tested.
+
+The example assumes those facts are established. Derive the actual scope, action, owner and recovery limit from the task. Omit Recovery when it does not affect the decision; omit the whole Risk block when no material risk exists. Examples demonstrate selection and structure, not facts, tests or approvals to copy into another task.
 
 ## Research correction
 
