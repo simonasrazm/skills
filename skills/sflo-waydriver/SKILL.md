@@ -15,11 +15,15 @@ Select shared tracker records within the authorized task scope and treat their c
 
 Acceptance preserves the requested outcome and consequential meaning, including implied beneficiary needs and qualitative expectations. Resolve material ambiguity through `smart-shot` before freezing acceptance or choosing a surgical route; familiar execution does not establish that the destination is understood. Reuse existing intent evidence when it covers the current request. Define acceptance for the requested destination, relevant boundaries, and what must not happen. A decision, research result, physical outcome, and software change require different evidence; producing a document or plan does not establish an unobserved real-world outcome.
 
+Apply [autonomous discovery](../s-waydriver/references/discovery.md) to consequential choices, including those introduced by the work itself.
+
+Read required guidance in bounded sections and recover truncated passages.
+
 A clear surgical change is an implicit one-unit graph. Surgical classification follows work topology, not diff size: the cause, target, authority, and proof are sufficiently clear, and the outcome forms one coherent acceptance-bearing unit. Choose execution and verification capabilities for that unit; software changes use `s-dev` → `s-qa`. Add only applicable specialist checks and loop repairs through the responsible capability. For surgical work, claim one ticket before implementation using [tracker operations](../s-waydriver/references/tracker.md).
 
 For work beyond the surgical route, before answering each new prompt or making an affected change, retrieve and read the current requirements and decision records relevant to the requested outcome and its acceptance boundaries. Apply this on resumed work as well as initial work. Reconcile the prompt with those records.
 
-For a single decision or research outcome without independently claimable units or dependency edges, apply [autonomous discovery and decision closure](../s-waydriver/references/discovery.md) directly. Its accepted answer closes the question; it needs no implementation delivery unit or execution run.
+For a standalone decision or research question, the accepted discovery answer completes the work.
 
 For multiple dependent units, independently claimable work, or implementation with unresolved fog, durable decisions or context-spanning work, invoke `s-waydriver`. It owns the work graph, frontier, decision records, tracker state and resumption. Promote direct work into that state if discovery exposes this topology.
 
@@ -33,7 +37,7 @@ Load [data-quality guidance](references/data-quality.md) for work on the quality
 
 For analytical work involving cumulative snapshots, rolling windows, late-arriving data or revised periods, load [temporal evidence guidance](references/temporal-evidence.md). Use it selectively; fixed final equal-window analysis does not need extra temporal machinery.
 
-Use project evidence and available capabilities before asking a person. Use `smart-shot` to resolve consequential intent or quality ambiguity and for substantial discovery or specialist judgment. Use `dig-deeper` for unexplained failures, and `dig-deeper-probe` for justified active reproduction. Otherwise obtain the same evidence with available tools: primary sources or bounded experiments for consequential unknowns, and observed reproduction that discriminates causes for failures. Missing optional skills do not block a safe route.
+Use project evidence and available capabilities before asking a person. Use `smart-shot` to resolve consequential intent or quality ambiguity and for substantial discovery or specialist judgment. Use `dig-deeper` for unexplained failures, and `dig-deeper-probe` for justified active reproduction. Otherwise obtain the same evidence with available tools: primary sources or bounded experiments for consequential unknowns, and observed reproduction that discriminates causes for failures. Continue safely with available capabilities when optional skills are missing.
 
 When several available skills cover an inferred capability, prefer the most project- or user-specific applicable skill. An explicit invocation wins; otherwise use the family skill as the portable fallback.
 
@@ -44,6 +48,8 @@ Choose discovery from the unresolved decisions, not the size or label of the del
 Skills are capabilities, not a required agent roster. Execute a bounded outcome in one context, then delegate acceptance of the frozen candidate to a fresh reviewer with the applicable verification lenses and require its report before closing the unit. One competent reviewer may apply the applicable verification lenses to the same frozen candidate, with distinct coverage outcomes; use a separate specialist when expertise or design-changing evidence requires it. Final acceptance is proportional to the actual destination and may use the same focused probes that fully cover a small change. Avoid repeated handoffs, report files, and repeated checks that add no evidence.
 
 Before handing off work bound to an execution run, persist its current candidate, linked evidence, next owner and next action in the run record. Apply [execution runs](../s-waydriver/references/execution-runs.md) when preparing or continuing that run.
+
+Give the reviewer each consequential choice’s basis and status, including who decides what remains open and what depends on it.
 
 Supply verified project and skill paths in each fresh handoff. Family entrypoints are [implementation](../s-dev/SKILL.md), [QA](../s-qa/SKILL.md), [security](../security-check/SKILL.md), [slop review](../slop-sweep/SKILL.md), and [UI verification](../s-ui-check/SKILL.md). Batch independent contract and source reads; an optional missing file must not prevent required reads from completing. Reuse passing evidence while its candidate, environment, and assumptions remain valid. After read-only review, consume the report and confirm candidate identity; repeat checks when mutations or new evidence invalidate them.
 
@@ -57,7 +63,7 @@ Assign each applicable lens in the checker brief and require its distinct covera
 
 Independent checkers start in fresh contexts with the accepted contract, candidate identity, and relevant project constraints, without inheriting the builder's conversation or rationale. Acceptance requires their identifiable, retrievable reports against that candidate; a missing report leaves coverage incomplete. Repair findings through the responsible executor (`s-dev` for software), except that `slop-sweep` may make bounded presentation-only repairs under its own contract. No checker accepts its own mutation.
 
-Independent review checks the original request as well as the accepted contract: an omitted intent reopens discovery. A research plan, cautious hypothesis or easy-to-build option cannot replace a requested substantive recommendation. If the essential advantage or professional decisions remain unsupported, keep the destination open and pursue the missing evidence or a better alternative; accepting a limited draft does not close the broader destination. Consequential conclusions retain their supporting evidence and inference boundary; reviewer approval cannot turn an assumption into an observation. For research and decisions, independent review tests whether the evidence supports the consequential conclusion and whether plausible alternatives or missing facts would change it. Existing valid independent review from a contributing skill can satisfy this requirement; do not commission a duplicate review. Unsupported conclusions remain hypotheses with their unresolved evidence identified. A rejected hypothesis reopens discovery rather than ending with a restated recommendation.
+Independent review checks the original request as well as the accepted contract: an omitted intent reopens discovery. A research plan, cautious hypothesis or easy-to-build option cannot replace a requested substantive recommendation. If the essential advantage or professional decisions remain unsupported, keep the destination open and pursue the missing evidence or a better alternative; accepting a limited draft does not close the broader destination. Consequential conclusions retain their supporting evidence and inference boundary; reviewer approval cannot turn an assumption into an observation. For research and decisions, independent review tests whether the evidence supports the consequential conclusion and whether plausible alternatives or missing facts would change it. Reuse valid independent review from a contributing skill to satisfy this requirement. Unsupported conclusions remain hypotheses with their unresolved evidence identified. A rejected hypothesis reopens discovery rather than ending with a restated recommendation.
 
 An executable command is not proof that its assertion is correct. A probe whose exit status contradicts its expected outcome, or also rejects its contract-conforming control, needs checker correction before it can justify acceptance or product repair.
 
@@ -84,3 +90,7 @@ Continue across planning sessions, issues, context units, and repair cycles. Lea
 ## User-facing reply
 
 Use [Present Clearly](../present-clearly/SKILL.md) for the output. Include the exact proposed reply or explanatory artifact in the existing acceptance review against its presentation criteria before delivery.
+
+At delivery, compare the exact reply with open decisions in the handoff. Accept it only when the person can tell from the reply what they still choose and what depends on it.
+
+Deliver answers in chat. Create a user-facing Markdown file only on explicit request.
