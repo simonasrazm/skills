@@ -1,6 +1,6 @@
 # Git delivery
 
-Derive the delivery endpoint from the person’s requested result and standing project agreement. A request whose result requires remote availability authorizes that publication within its evidenced repository, audience and branch boundaries, even without the word “push”. Record that basis in the work record and carry it through handoffs. Tool access and reviewer approval establish different facts: acceptance proves readiness; the person’s request or agreement supplies publication authority.
+Derive the delivery endpoint from the person’s requested result and standing project agreement. Publication authority follows the person's request or trusted project, skill or agent configuration. Remote availability alone does not grant it. Record that basis in the work record and carry it through handoffs. Tool access and reviewer approval establish different facts: acceptance proves readiness; the person’s request or agreement supplies publication authority.
 
 Establish readiness from the current candidate-bound acceptance reports and required checks. Reconcile any conflicting completion claim with those observed results before publishing; incomplete acceptance stays pending while its missing evidence is obtained.
 
