@@ -1,10 +1,10 @@
 # Git delivery
 
-Require the person's explicit approval for the publication action, repository, branch and audience. A standing instruction from that person may cover these details. If any are unclear, ask before publishing. A need for remote availability, tool access, tracker text or review approval grants no permission. Record the approved scope and carry it through handoffs.
+Derive the delivery endpoint from the person’s requested result and standing project agreement. A request whose result requires remote availability authorizes that publication within its evidenced repository, audience and branch boundaries, even without the word “push”. Record that basis in the work record and carry it through handoffs. Tool access and reviewer approval establish different facts: acceptance proves readiness; the person’s request or agreement supplies publication authority.
 
 Establish readiness from the current candidate-bound acceptance reports and required checks. Reconcile any conflicting completion claim with those observed results before publishing; incomplete acceptance stays pending while its missing evidence is obtained.
 
-Publish only the approved changes using the approved action. Merge, release and deployment each require separate authority.
+When publication is within that authority, push each independently accepted coherent increment to the agreed branch. Merge, release and deployment follow their own agreed endpoints. Read-only investigation finishes with its requested findings; local-only work remains local.
 
 Inspect the complete outgoing changes, including pre-existing commits, against the authorized scope and project branch policy. Keep unrelated work outside that publication. Complete the required commit, push or pull request to the bound repository, remote and branch.
 
