@@ -1,6 +1,6 @@
 # SFLO Waydriver
 
-Use `sflo-waydriver` to carry a problem from discovery through execution, independent checks and repair. It uses a durable work map when decisions or dependencies require one; a clear surgical fix stays small.
+Use `sflo-waydriver` to carry a problem from discovery through execution, independent checks and repair. A well-defined task stays in one ticket. Decisions or dependencies that need coordination use a durable work map.
 
 ```text
 Use sflo-waydriver to fix the duplicate submission bug.

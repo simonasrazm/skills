@@ -1,6 +1,6 @@
 # Execution runs
 
-Create new execution runs at project-local `.scratch/.sflo/NN-<slug>/run.md`. Each executing delivery unit links its run; the run links back to its authoritative unit. For a numbered unit, retain its NN- prefix in the new run name. Preserve existing unit IDs and run paths. Choose a project-wide unique slug, including an effort name when numbering repeats. Decision-only exploration stays in its decision ticket; a clear surgical change keeps its implicit unit unless durable coordination is already needed.
+Create new execution runs at project-local `.scratch/.sflo/NN-<slug>/run.md`. Each executing delivery unit links its run; the run links back to its authoritative unit. For a numbered unit, retain its NN- prefix in the new run name. Preserve existing unit IDs and run paths. Choose a project-wide unique slug, including an effort name when numbering repeats. Decision-only exploration stays in its decision ticket; a [well-defined task](tracker.md#well-defined-tasks) stays in its ticket until durable coordination is needed.
 
 The unit owns acceptance, dependencies and lasting-decision links. The run owns execution progress, candidate identity, check results and repair history. Link the accepted contract revision instead of copying its requirements. Identify the contract by an immutable revision or a hashed acceptance snapshot linked from the run. The snapshot contains the accepted requirements and boundaries; status, evidence and pending-input updates stay outside it, so progress does not change contract identity.
 

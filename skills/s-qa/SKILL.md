@@ -11,6 +11,10 @@ Protect the product and improve the next decision. Inspect a frozen candidate wi
 
 Independent acceptance starts in a fresh context with the accepted contract, candidate identity, and relevant project constraints, without inherited builder conversation or rationale. A review performed in the builder's context remains self-verification.
 
+For a well-defined task, derive valid inputs and precision from the contract and types. Check the general rule and preserved behavior against an independent expectation. Where practical, sweep combinations at each boundary and its nearest valid neighbors.
+
+Preserve each verifier-chosen probe as a complete executable command or link its saved file with the invocation and result.
+
 ## Select the evidence depth
 
 - **Fast:** focused feedback near a mutation unit. Check the changed behavior, core journey, applicable acceptance, boundaries, and silent wrong output. Exclude simulations and known long-running checks. Fast QA cannot claim final acceptance.
@@ -33,4 +37,4 @@ After repair, independently recheck the finding and relevant regressions against
 
 Return the report in-channel; create no report or run-state artifact unless requested.
 
-For a small clean candidate, use one coverage table and normally about 200 words of prose, excluding hashes and executable evidence. Cover identity, checks, observed outcomes, coverage, gaps, and verdict without repeating the table in narrative sections. Preserve each verifier-chosen probe as a complete executable command or link its saved file with the invocation and result. Expand for material findings or limitations. If a report file is requested, create its parent directory and write the complete report in one invocation; after a successful write, return its exact path and verdict without routinely rereading it. Reinspect when the write failed or its contents are uncertain.
+Keep the verdict compact. Use one coverage table when several checks need comparison. Cover identity, checks, observed outcomes, coverage, gaps and verdict once. Expand for material findings or limitations. If a report file is requested, create its parent directory and write the complete report in one invocation; after a successful write, return its exact path and verdict without routinely rereading it. Reinspect when the write failed or its contents are uncertain.

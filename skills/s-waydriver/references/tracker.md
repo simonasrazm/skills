@@ -4,6 +4,12 @@ Prefer the project's configured issue tracker and its native child, dependency, 
 
 Before creating tickets in a shared tracker, establish the intended tracking location from explicit configuration or relevant existing work and ownership. Record the evidence connecting this effort to that location. When investigation leaves plausible alternatives unresolved, ask the person where the effort belongs and keep proposed tickets locally until answered. Bind the established location to its intended account/tenant, project or repository, and visibility. Verify native IDs and actual states rather than treating a local label mapping as a tracker mutation.
 
+## Well-defined tasks
+
+Use one ticket in the configured tracker or `.scratch/<effort>/delivery/NN-<slug>.md`. Keep status, acceptance, candidate and evidence together there through closure. When durable coordination becomes necessary, link the run from that ticket and follow the workflow below.
+
+## Coordinated work
+
 Maintain two linked carriers:
 
 - a Wayfinder-compatible **decision map** with decision-ticket children;
