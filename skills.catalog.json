@@ -114,6 +114,13 @@
       "maturity": "stable",
       "releaseUnit": "retrospective",
       "version": "0.1.0"
+    },
+    {
+      "name": "narrated-increment",
+      "path": "skills/narrated-increment",
+      "maturity": "arena",
+      "releaseUnit": "narrated-increment",
+      "version": "0.1.0"
     }
   ],
   "releaseUnits": {
@@ -162,6 +169,10 @@
       "members": [
         "retrospective"
       ]
+    },
+    "narrated-increment": {
+      "version": "0.1.0",
+      "members": ["narrated-increment"]
     }
   }
 }

@@ -1,0 +1,12 @@
+default: system default
+
+# Choose one installed voice per language in .narrated-increment.yaml.
+# lt-LT: com.apple.voice.Ona.premium  # macOS
+# en-US: Microsoft Zira Desktop       # Windows (System.Speech)
+
+# Linux / Kubernetes · Piper at 15% faster than each voice's normal pace
+# lt-LT: {voice: lt_LT-reginute1-medium, speed: 1.15}
+# en-US: {voice: en_US-lessac-high, speed: 1.15}
+
+# Kokoro
+# en-US: af_nova

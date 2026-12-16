@@ -89,6 +89,8 @@ Continue across planning sessions, issues, context units, and repair cycles. Lea
 
 ## User-facing reply
 
+**Narrated previews.** Respect restrictions and opt-outs. Default to `off` for approval-gated work, `request` if unclear, otherwise `auto`. Apply [preview policy](references/narrated-previews.md) at setup, on a readiness check or explicit video request. In auto, apply it once at handoff only with a declared ready, approved workflow and a substantial change where video reveals something important a short explanation, still or table would miss. Otherwise skip silently without loading, probing or installing. Append a link if a verified preview was produced.
+
 Use [Present Clearly](../present-clearly/SKILL.md) for the output. Include the exact proposed reply or explanatory artifact in the existing acceptance review against its presentation criteria before delivery.
 
 At delivery, compare the exact reply with open decisions in the handoff. Accept it only when the person can tell from the reply what they still choose and what depends on it.
