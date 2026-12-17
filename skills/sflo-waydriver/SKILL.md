@@ -45,6 +45,8 @@ Choose discovery from the unresolved decisions, not the size or label of the del
 
 ## Deliver and close the loop
 
+Carry the starting state through handoffs to isolate this task’s changes.
+
 Skills are capabilities, not a required agent roster. Execute a bounded outcome in one context, then delegate acceptance of the frozen candidate to a fresh reviewer with the applicable verification lenses and require its report before closing the unit. One competent reviewer may apply the applicable verification lenses to the same frozen candidate, with distinct coverage outcomes; use a separate specialist when expertise or design-changing evidence requires it. Final acceptance is proportional to the actual destination and may use the same focused probes that fully cover a small change. Avoid repeated handoffs, report files, and repeated checks that add no evidence.
 
 Before handing off work bound to an execution run, persist its current candidate, linked evidence, next owner and next action in the run record. Apply [execution runs](../s-waydriver/references/execution-runs.md) when preparing or continuing that run.
@@ -67,7 +69,7 @@ Independent review checks the original request as well as the accepted contract:
 
 An executable command is not proof that its assertion is correct. A probe whose exit status contradicts its expected outcome, or also rejects its contract-conforming control, needs checker correction before it can justify acceptance or product repair.
 
-Checker handoffs link the current requirements and their sources: explicit requests, justified derived requirements, and accepted corrections. Preserve the intended outcome across decomposition; distinguish supported deductions from unresolved assumptions and human approval. The acceptance record binds each material requirement to observed evidence and a met/open verdict, alongside candidate identity and applicable specialist outcomes. State separately what a bounded check passed and whether the requested destination is complete; uncovered material requirements stay open. Expand for material findings or limitations. Preserve complete executable probes or link their saved files and invocation; shorten repeated prose before evidence. When a report file is requested, its writer owns directory creation and the report write in one invocation. A successful write needs no routine author reread; uncertainty or failure does. Return the exact path and verdict. The conductor still reads the report and confirms its candidate before acceptance.
+Checker handoffs link the current requirements and their sources: explicit requests, justified derived requirements, and accepted corrections. Preserve the intended outcome across decomposition; distinguish supported deductions from unresolved assumptions and human approval. The acceptance record binds each material requirement to observed evidence and a met/open verdict, alongside candidate identity and applicable specialist outcomes. Require an explicit verdict on the whole request. A partial pass cannot close it. Expand for material findings or limitations. Preserve complete executable probes or link their saved files and invocation; shorten repeated prose before evidence. When a report file is requested, its writer owns directory creation and the report write in one invocation. A successful write needs no routine author reread; uncertainty or failure does. Return the exact path and verdict. The conductor still reads the report and confirms its candidate before acceptance.
 
 ## Cross boundaries safely
 
@@ -90,6 +92,8 @@ Continue across planning sessions, issues, context units, and repair cycles. Lea
 ## User-facing reply
 
 **Narrated previews.** Respect restrictions and opt-outs. Default to `off` for approval-gated work, `request` if unclear, otherwise `auto`. Apply [preview policy](references/narrated-previews.md) at setup, on a readiness check or explicit video request. In auto, apply it once at handoff only with a declared ready, approved workflow and a substantial change where video reveals something important a short explanation, still or table would miss. Otherwise skip silently without loading, probing or installing. Append a link if a verified preview was produced.
+
+For changes, include the [change summary](references/change-summary.md) only when verified. Add only verified preview links, requested details or material caveats. Check the rendered result.
 
 Use [Present Clearly](../present-clearly/SKILL.md) for the output. Include the exact proposed reply or explanatory artifact in the existing acceptance review against its presentation criteria before delivery.
 

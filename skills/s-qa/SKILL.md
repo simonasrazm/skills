@@ -21,15 +21,15 @@ Preserve each verifier-chosen probe as a complete executable command or link its
 - **Slice:** exercise a meaningful vertical slice across its real layers and interfaces. Use rendered interaction or simulation when that is where the failure can exist.
 - **Final:** exercise accumulated acceptance, cross-slice behavior, regressions, integration, and the destination as a whole. This mode owns justified end-to-end simulations and reuses current unaffected evidence.
 
-The project's testing pyramid and defined checks remain authoritative. These modes describe feedback placement and cost, not code-versus-no-code techniques.
+Follow the project's agreed checks. For software, apply [software verification](references/software.md).
 
 ## Produce actionable evidence
 
-For every applicable acceptance condition, record the action or command, observed result, evidence location, and pass/fail/blocked verdict. Add a verifier-chosen probe against the riskiest plausible false pass.
+For every applicable acceptance condition, record what you checked, the result, evidence location and verdict. Independently test the likeliest way the work could pass while missing its purpose.
 
-Before issuing a defect, locate the exact failing evidence and recheck that location with a focused observation or discriminating probe. Reconcile conflicting observations so the finding supports a repair rather than an inspection error.
+Before issuing a defect, locate the exact failing evidence and recheck that location with a focused observation or discriminating probe. Reconcile conflicting observations. Treat a new check as inconclusive until it passes a comparable good case. Show who is affected, how and with what consequence. A demonstrated breach of a stated promise counts even without a reported incident. Limit the claim to the context proved. Keep hypothetical impact separate from required repairs.
 
-A probe's exit status must match its stated expectation: required rejection is a passing outcome, not a failed test. For a new defect probe, demonstrate that the same assertion passes a contract-conforming control and fails the suspected behavior, using isolated fixtures when necessary. If a control cannot be established, report that limitation and keep the probe's verdict provisional.
+Review the whole change for simplifications and shortcuts. Require removal of confirmed leftovers in scope. Share only decisions that must change together.
 
 Report supported observations as defects, observed boundaries or undecided policy, coverage gaps, user/operator friction, or actionable opportunities. When visual presentation or interaction is material to the requested outcome, established quality target or a concrete presentation risk, read and apply [S UI Check](../s-ui-check/SKILL.md) in its delivered medium. When it contains content intended for people, read and apply [Slop Sweep](../slop-sweep/SKILL.md). Select checks appropriate to the medium and intended use. Report applicable coverage outcomes distinctly; missing rendered evidence leaves visual acceptance open. Avoid quotas and tracker pollution; connect related symptoms to the smallest evidenced cause.
 
@@ -37,4 +37,4 @@ After repair, independently recheck the finding and relevant regressions against
 
 Return the report in-channel; create no report or run-state artifact unless requested.
 
-Keep the verdict compact. Use one coverage table when several checks need comparison. Cover identity, checks, observed outcomes, coverage, gaps and verdict once. Expand for material findings or limitations. If a report file is requested, create its parent directory and write the complete report in one invocation; after a successful write, return its exact path and verdict without routinely rereading it. Reinspect when the write failed or its contents are uncertain.
+Keep the verdict compact. Use one coverage table when several checks need comparison. Cover identity, checks, observed outcomes, coverage, gaps and verdict once. Include what someone needs to verify the finding. Expand for material findings or limitations. If a report file is requested, create its parent directory and write the complete report in one invocation; after a successful write, return its exact path and verdict without routinely rereading it. Reinspect when the write failed or its contents are uncertain.

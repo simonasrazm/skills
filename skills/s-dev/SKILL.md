@@ -19,7 +19,7 @@ Build in vertical slices. For code, repeat this cycle:
 
 Pair each edit with its check in one tool invocation when sequential execution is supported; inspect the result before the next cycle.
 
-When a failure cannot be represented in an executable test, establish the corresponding observable falsifier. Refactor only while established behavior stays proven. When a rule is demonstrably repeated or already varies, place it behind one local seam that improves locality and leverage; avoid speculative layers and generic abstractions.
+When a failure cannot be represented in an executable test, establish the corresponding observable falsifier. Refactor only while established behavior stays proven. When a rule repeats or already varies, keep it behind one local seam. Share only decisions that must change together. Avoid speculative layers and generic abstractions.
 
 For non-code artifacts, establish the cheapest meaningful falsifier before settling the final change. Follow the medium's acceptance conditions rather than translating code rituals mechanically.
 
@@ -27,4 +27,4 @@ UI work follows the project's design system. If none exists, establish a proport
 
 Preserve project conventions and previously proven behavior. Return the candidate identity, changed paths, intended delta, and builder checks to the caller. Builder checks establish readiness; they are not independent acceptance. Standalone use creates no run-state artifact.
 
-For repair, reproduce or validate the finding against its candidate, fix the smallest coherent cause, and issue a new candidate identity. Route unexplained failures to an evidence-first diagnostic capability, including active reproduction when justified. Return the candidate to the checker that owns the invalidated evidence.
+For repair, verify findings against the candidate, address all confirmed defects together with the smallest fixes at their source and issue a new candidate identity. Route unexplained failures to an evidence-first diagnostic capability, including active reproduction when justified. Return the candidate to the checker that owns the invalidated evidence.
