@@ -14,7 +14,7 @@ Skills for Software (or any work) Factory, deep diagnosis, hard decisions and ve
 | [Dig Deeper Probe](skills/dig-deeper-probe/) | Reproduce failures and run controlled experiments when observation is not enough. Install tools with consent or within your established execution boundary | `2.0.1` |
 | [Fast Shot](skills/fast-shot/) | Get a moderately better result from a weak prompt through a lighter, much faster Smart Shot | `0.1.0` |
 | [Retrospective](skills/retrospective/) | Find why skills and workflows fell short. Suggest evidence-backed improvements for future work. | `0.1.0` |
-| [Narrated Increment](skills/narrated-increment/) | Show a change, decision or prototype in a short narrated video. Optional, experimental. | `0.1.0` |
+| [Narrate Video](skills/narrate-video/) | Explain a subject or show a change in a short narrated video. Optional, experimental. | `0.1.0` |
 | [Slop Sweep](skills/slop-sweep/) | Remove unjustified filler and complexity from prose, plans, interfaces or code; repair presentation when authorized. | `1.0.1-rc.2` |
 | [Security Check](skills/security-check/) | First line for the security risks. Use linters, scanners and other means for any professional delivery. | `1.0.1-rc.2` |
 
@@ -41,23 +41,25 @@ Retrospective uses Present Clearly for its findings and recommendations. Both ar
 
 The complete bundle includes SFLO Waydriver and its execution, review and discovery skills.
 
-**Narrated Increment** contains instructions for producing and checking a video. It can use recorded evidence, an installed voice and an approved compositor. A provider with a fixed toolchain owns its lockfile, models and fonts. This lets a desktop and a restricted worker use the same skill without sharing a runtime. Installing the skill alone does not provision video tools.
+### Narrate Video
 
-The [factory or SFLO](skills/sflo-waydriver/references/narrated-previews.md) selects the work, checks permissions and manages retention and delivery. At SFLO setup, ask “Check narrated preview readiness.” Set `Narrated previews: auto`, `request` or `off` in trusted project or harness instructions, alongside your tracker preference.
+Use `narrate-video` on its own or through SFLO. For setup, ask your agent “Configure Narrate Video with my installed voices and test a short clip.” A typical setup uses FFmpeg, ffprobe, local speech and a way to review picture and sound.
 
-| Default context | Mode | Behavior |
+[SFLO](skills/sflo-waydriver/SKILL.md#user-facing-reply) decides when to make a preview. Set `Narrated previews: auto`, `request` or `off` alongside your tracker preference.
+
+| Mode | Default context | When a video is made |
 |---|---|---|
-| Ordinary use | `auto` | One preview for a substantial change if an approved workflow is ready and seeing the change unfold explains something a short explanation, still or table would miss. |
-| Unknown environment | `request` | “Explain the change” gets an explanation. “Make a video comparing the two drafts” requests a video. |
-| Regulated or approval-gated environment | `off` | No video until an authorized owner enables it. |
+| `auto` | Ordinary use | On request, or when seeing a substantial change unfold explains something text, a still or a table would miss. |
+| `request` | Unclear environment | Only for an explicit video request. “Explain the change” leaves the format open. |
+| `off` | Approval-gated work | Disabled in SFLO. |
 
-Require the host to declare a ready workflow for automatic use. Respect stricter project or organization policy. Without a declaration, automatic handoffs skip silently. A factory can surface the readiness check once during provisioning. There is no background installer or per-task reminder. A verified preview replaces the prior disposable video at `.scratch/narrated-increment/latest.mp4` or its harness equivalent.
+At setup, report missing tools once. Enable automatic previews by declaring the workflow ready in the host or project instructions. Rendering never installs dependencies. SFLO keeps at most one disposable preview in each work folder, such as `.scratch/<slug>/` or `.scratch/.sflo/NN-<slug>/`. Chats working on the same slug share that preview. Keep lasting deliverables separate.
 
-Narrated Increment also works on its own. Its [voice defaults](skills/narrated-increment/assets/voice.yaml) use the system voice for the narration language. No setup or copy step is required. To pin a voice, ask your agent to set it for a language in the project or folder's `.narrated-increment.yaml`. The nearest file inside the project wins and survives skill updates. A caller can supply an approved voice directly. Preferences never enable previews or authorize a service.
+The [voice settings](skills/narrate-video/assets/voice.yaml) default to the system voice. Set `.narrate-video.yaml` beside the installed skill or override it in a project folder. On workers, provision runtimes and models separately and mount the settings if needed.
 
-On Linux or Kubernetes, provision the approved speech runtime and model files once in the worker image or a mounted volume. Pass the voice through the caller or mount a [ConfigMap](https://kubernetes.io/docs/concepts/configuration/configmap/) as `.narrated-increment.yaml` in the task folder. For Lithuanian, Piper needs Lithuanian phonemization and its stress dictionary.
+[Supertonic 3](https://github.com/supertone-oss-archive/supertonic) supports English and Lithuanian. The project is archived and support has ended. For Lithuanian with Piper, include the stress dictionary. For `speed: 1.15`, divide the model’s [length scale](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md) by 1.15.
 
-Choose the narration language from the request, audience or conversation. The [voice examples](skills/narrated-increment/assets/voice.yaml) show alternatives for each language. Piper quality is part of the installed model name. For `speed: 1.15`, divide the model's own [length scale](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md) by 1.15. Actual durations vary by phrase.
+Adapted from [Lucas Meijer’s Narrated Video](https://github.com/lucasmeijer/lucas-skills/tree/main/skills/narrated-video).
 
 ## Install
 

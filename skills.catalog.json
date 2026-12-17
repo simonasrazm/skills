@@ -116,10 +116,10 @@
       "version": "0.1.0"
     },
     {
-      "name": "narrated-increment",
-      "path": "skills/narrated-increment",
+      "name": "narrate-video",
+      "path": "skills/narrate-video",
       "maturity": "arena",
-      "releaseUnit": "narrated-increment",
+      "releaseUnit": "narrate-video",
       "version": "0.1.0"
     }
   ],
@@ -170,9 +170,9 @@
         "retrospective"
       ]
     },
-    "narrated-increment": {
+    "narrate-video": {
       "version": "0.1.0",
-      "members": ["narrated-increment"]
+      "members": ["narrate-video"]
     }
   }
 }

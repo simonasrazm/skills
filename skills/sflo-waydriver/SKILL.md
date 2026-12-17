@@ -91,9 +91,15 @@ Continue across planning sessions, issues, context units, and repair cycles. Lea
 
 ## User-facing reply
 
-**Narrated previews.** Respect restrictions and opt-outs. Default to `off` for approval-gated work, `request` if unclear, otherwise `auto`. Apply [preview policy](references/narrated-previews.md) at setup, on a readiness check or explicit video request. In auto, apply it once at handoff only with a declared ready, approved workflow and a substantial change where video reveals something important a short explanation, still or table would miss. Otherwise skip silently without loading, probing or installing. Append a link if a verified preview was produced.
+**Narrated previews.** Unless configured, use `off` for approval-gated work, `request` if unclear, otherwise `auto`.
 
-For changes, include the [change summary](references/change-summary.md) only when verified. Add only verified preview links, requested details or material caveats. Check the rendered result.
+- `off` disables video.
+- `request` runs `narrate-video` only for an explicit video request.
+- `auto` also permits one preview at handoff. Require declared readiness and a substantial change where seeing the sequence reveals something text, a still or a table would miss. Otherwise skip silently without probing or installing.
+
+Keep at most one disposable preview per work slug in its existing `.scratch` folder. Use a fresh filename. Serialize replacements within that slug and remove only its previous owned preview after verifying the new one. Never follow symlinks.
+
+For changes, include the [change summary](references/change-summary.md) only when verified. Embed the video. Check the rendered result.
 
 Use [Present Clearly](../present-clearly/SKILL.md) for the output. Include the exact proposed reply or explanatory artifact in the existing acceptance review against its presentation criteria before delivery.
 

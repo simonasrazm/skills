@@ -44,7 +44,7 @@
         "./skills/slop-sweep",
         "./skills/smart-shot",
         "./skills/retrospective",
-        "./skills/narrated-increment"
+        "./skills/narrate-video"
       ],
       "strict": false
     }
