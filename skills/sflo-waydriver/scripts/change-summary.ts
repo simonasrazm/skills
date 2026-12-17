@@ -49,12 +49,15 @@ export function summary(rows: unknown, mode: string) {
   if (mode === 'plain') return parts.join(' ')
   if (mode !== 'ansi' && mode !== 'chat') throw Error('Expected plain, ansi or chat')
   if (!parts.length) return ''
-  const colored = parts.map(part => {
+  if (mode === 'chat') {
+    const body = parts.join(' ').replace(/[^+-]+|\+(\d+) -(\d+)/g, (text, added, removed) =>
+      added ? '{\\color{limegreen}+' + added + '}\\;{\\color{red}-' + removed + '}' : '\\text{' + text + '}')
+    return '\\(\\color{gray}' + body + '\\)'
+  }
+  return parts.map(part => {
     const index = part.startsWith('+') ? 1 : part.startsWith('-') ? 2 : 0
-    if (mode === 'ansi') return '\x1b[' + [90, 32, 31][index] + 'm' + part + '\x1b[0m'
-    return '\\textcolor{#' + ['9CA3AF', '34C77B', 'F06464'][index] + '}{\\text{' + part + '}}'
-  })
-  return mode === 'ansi' ? colored.join(' ') : '\\( ' + colored.join('\\;') + ' \\)'
+    return '\x1b[' + [90, 32, 31][index] + 'm' + part + '\x1b[0m'
+  }).join(' ')
 }
 
 const byName = process.argv[2] === '--by-name'

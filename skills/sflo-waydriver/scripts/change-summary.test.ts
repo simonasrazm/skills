@@ -18,10 +18,10 @@ test('keeps verified counts without inventing unknown totals', () => {
 })
 test('uses the entire signed number for color in both supported media', () => {
   const skill = [['skill', 1, 22, 40]]
-  expect(summary(skill, 'chat')).toBe(String.raw`\( \textcolor{#9CA3AF}{\text{1 skill}}\;\textcolor{#34C77B}{\text{+22}}\;\textcolor{#F06464}{\text{-40}}\;\textcolor{#9CA3AF}{\text{words}} \)`)
+  expect(summary(skill, 'chat')).toBe(String.raw`\(\color{gray}\text{1 skill }{\color{limegreen}+22}\;{\color{red}-40}\text{ words}\)`)
   expect(summary(skill, 'ansi')).toBe('\x1b[90m1 skill\x1b[0m \x1b[32m+22\x1b[0m \x1b[31m-40\x1b[0m \x1b[90mwords\x1b[0m')
   expect(summary([], 'chat')).toBe('')
-  expect(summary(mixed, 'chat')).toContain(String.raw`\textcolor{#9CA3AF}{\text{Tests}}\;\textcolor{#34C77B}{\text{+7}}\;\textcolor{#F06464}{\text{-3}}`)
+  expect(summary(mixed, 'chat')).toContain(String.raw`\text{ lines | Tests }{\color{limegreen}+7}\;{\color{red}-3}`)
 })
 test('rejects invalid or incomplete inputs', () => {
   for (const bad of [null, [null], [['other', 1]], [['code', 1, 2]], [['code', 0]], [['test', 1, -1, 0]],
@@ -35,7 +35,7 @@ test('command checks every byte of the proposed summary against the verified row
   const s = summary(mixed, 'chat')
   expect(result.stdout.toString()).toBe(s + '\n')
   expect(run('chat', s).exitCode).toBe(0)
-  for (const bad of [s.slice(0,-3) + ' +999 \\)', s + '\nextra', s.replace('34C77B', 'F06464'), s.replace('+30','+31'), ''])
+  for (const bad of [s.slice(0,-3) + ' +999 \\)', s + '\nextra', s.replace('limegreen', 'red'), s.replace('+30','+31'), ''])
     expect(run('chat', bad).exitCode).toBe(1)
 })
 
