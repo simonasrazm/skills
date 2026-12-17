@@ -99,7 +99,7 @@ Continue across planning sessions, issues, context units, and repair cycles. Lea
 
 Keep at most one disposable preview per work slug in its existing `.scratch` folder. Use a fresh filename. Serialize replacements within that slug and remove only its previous owned preview after verifying the new one. Never follow symlinks.
 
-For changes, include the [change summary](references/change-summary.md) only when verified. Embed the video. Check the rendered result.
+Supply [verified change counts](references/change-summary.md) when available. Embed the video. Check the rendered result.
 
 Use [Present Clearly](../present-clearly/SKILL.md) for the output. Include the exact proposed reply or explanatory artifact in the existing acceptance review against its presentation criteria before delivery.
 

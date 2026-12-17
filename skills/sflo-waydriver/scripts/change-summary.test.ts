@@ -16,12 +16,12 @@ test('keeps verified counts without inventing unknown totals', () => {
   expect(summary([['code', 1], ['code', 1, 5, 2], ['test', 1, 0, 2]], 'plain')).toBe('3 files | Tests +0 -2')
   expect(summary([['document', 1]], 'plain')).toBe('1 document')
 })
-test('uses the entire signed number for color in both supported media', () => {
+test('returns plain counts for chat and colors signed numbers in terminals', () => {
   const skill = [['skill', 1, 22, 40]]
-  expect(summary(skill, 'chat')).toBe(String.raw`\(\color{gray}\text{1 skill }{\color{limegreen}+22}\;{\color{red}-40}\text{ words}\)`)
+  expect(summary(skill, 'chat')).toBe('1 skill +22 -40 words')
   expect(summary(skill, 'ansi')).toBe('\x1b[90m1 skill\x1b[0m \x1b[32m+22\x1b[0m \x1b[31m-40\x1b[0m \x1b[90mwords\x1b[0m')
   expect(summary([], 'chat')).toBe('')
-  expect(summary(mixed, 'chat')).toContain(String.raw`\text{ lines | Tests }{\color{limegreen}+7}\;{\color{red}-3}`)
+  expect(summary(mixed, 'chat')).toBe(summary(mixed, 'plain'))
 })
 test('rejects invalid or incomplete inputs', () => {
   for (const bad of [null, [null], [['other', 1]], [['code', 1, 2]], [['code', 0]], [['test', 1, -1, 0]],
@@ -35,7 +35,7 @@ test('command checks every byte of the proposed summary against the verified row
   const s = summary(mixed, 'chat')
   expect(result.stdout.toString()).toBe(s + '\n')
   expect(run('chat', s).exitCode).toBe(0)
-  for (const bad of [s.slice(0,-3) + ' +999 \\)', s + '\nextra', s.replace('limegreen', 'red'), s.replace('+30','+31'), ''])
+  for (const bad of ['`' + s + '`', s + '\nextra', s.replace('-', '−'), s.replace('+30','+31'), ''])
     expect(run('chat', bad).exitCode).toBe(1)
 })
 

@@ -46,14 +46,8 @@ export function summary(rows: unknown, mode: string) {
   }
   if (skill.count) group(label(skill.count, 'skill'), skill, 'words')
   if (document.count) group(label(document.count, 'document'), document, 'words')
-  if (mode === 'plain') return parts.join(' ')
-  if (mode !== 'ansi' && mode !== 'chat') throw Error('Expected plain, ansi or chat')
-  if (!parts.length) return ''
-  if (mode === 'chat') {
-    const body = parts.join(' ').replace(/[^+-]+|\+(\d+) -(\d+)/g, (text, added, removed) =>
-      added ? '{\\color{limegreen}+' + added + '}\\;{\\color{red}-' + removed + '}' : '\\text{' + text + '}')
-    return '\\(\\color{gray}' + body + '\\)'
-  }
+  if (mode === 'plain' || mode === 'chat') return parts.join(' ')
+  if (mode !== 'ansi') throw Error('Expected plain, ansi or chat')
   return parts.map(part => {
     const index = part.startsWith('+') ? 1 : part.startsWith('-') ? 2 : 0
     return '\x1b[' + [90, 32, 31][index] + 'm' + part + '\x1b[0m'
