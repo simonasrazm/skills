@@ -69,7 +69,11 @@ test('optional reporting emits only verified output and leaves delivery independ
   const input = JSON.stringify(mixed)
   expect(run(input, '')).toBe('')
   expect(run('{')).toBe('')
-  if (Bun.which('timeout')) expect(run(input)).toBe(summary(mixed, 'chat') + '\n')
+  if (Bun.which('timeout')) {
+    expect(run(input)).toBe(summary(mixed, 'chat') + '\n')
+    const large = Array(100_000).fill(['code', 1, 1, 1])
+    expect(run(JSON.stringify(large))).toBe(summary(large, 'chat') + '\n')
+  }
 })
 
 test.skipIf(!Bun.which('timeout'))('patch totals use exact or inferred roles independently of the caller directory', () => {
