@@ -15,7 +15,7 @@ A research update may change the conclusion or its support without changing any 
 Media library → local command verification → evidence for repair/review
 
 ```diff
-   Setup + import succeed; checks run in sequence
+1 file
 -  List fails → stop → search/export never checked
 +  List fails → record failure → check search/export
    Any failed check → whole run FAILS
