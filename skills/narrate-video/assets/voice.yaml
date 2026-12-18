@@ -9,5 +9,6 @@ default: system default
 # en-US: {voice: en_US-lessac-high, speed: 1.15}
 
 # Supertonic 3
+# en-US: {voice: M1, speed: 1.0, total_steps: 12}
 # en-US: F1
 # lt-LT: F1
