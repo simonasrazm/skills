@@ -45,17 +45,17 @@ The complete bundle includes SFLO Waydriver and its execution, review and discov
 
 Use `narrate-video` on its own or through SFLO. For setup, ask your agent “Configure Narrate Video with my installed voices and test a short clip.” A typical setup uses FFmpeg, ffprobe, local speech and a way to review picture and sound.
 
-[SFLO](skills/sflo-waydriver/SKILL.md#user-facing-reply) decides when to make a preview. Set `Narrated previews: auto`, `request` or `off` alongside your tracker preference.
+[SFLO](skills/sflo-waydriver/SKILL.md#user-facing-reply) decides when to make a preview. Set `previews: auto`, `previews: request` or `previews: "off"` in `.narrate-video.yaml`.
 
 | Mode | Default context | When a video is made |
 |---|---|---|
-| `auto` | Ordinary use | On request, or when seeing a substantial change unfold explains something text, a still or a table would miss. |
+| `auto` | Ordinary use | On request, or when a narrated preview would help the user understand, decide, or act. |
 | `request` | Unclear environment | Only for an explicit video request. “Explain the change” leaves the format open. |
 | `off` | Approval-gated work | Disabled in SFLO. |
 
-At setup, report missing tools once. Enable automatic previews by declaring the workflow ready in the host or project instructions. Rendering never installs dependencies. SFLO keeps at most one disposable preview in each work folder, such as `.scratch/<slug>/` or `.scratch/.sflo/NN-<slug>/`. Chats working on the same slug share that preview. Keep lasting deliverables separate.
+At setup, report missing tools once. Rendering never installs dependencies. SFLO keeps at most one disposable preview in each work folder, such as `.scratch/<slug>/` or `.scratch/.sflo/NN-<slug>/`. Chats working on the same slug share that preview. Keep lasting deliverables separate.
 
-The [voice settings](skills/narrate-video/assets/voice.yaml) default to the system voice. Set `.narrate-video.yaml` beside the installed skill or override it in a project folder. On workers, provision runtimes and models separately and mount the settings if needed.
+The [voice settings](skills/narrate-video/assets/voice.yaml) default to the system voice. Set `.narrate-video.yaml` beside the installed skill or override it in a project folder. For containers, provision runtimes and models separately and mount the settings if needed.
 
 [Supertonic 3](https://github.com/supertone-oss-archive/supertonic) supports English and Lithuanian. The project is archived and support has ended. For Lithuanian with Piper, include the stress dictionary. For `speed: 1.15`, divide the model’s [length scale](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md) by 1.15.
 

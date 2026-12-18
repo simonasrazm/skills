@@ -6,6 +6,12 @@ Use `sflo-waydriver` to carry a problem from discovery through execution, indepe
 Use sflo-waydriver to fix the duplicate submission bug.
 ```
 
+Before answering, Waydriver checks its own draft and resolves any research, comparison or design work the user would otherwise have to request. It leaves preferences and permission with the user. The defaults are five nested follow-ups per branch and ten repair rounds overall. You can override either limit.
+
+```text
+Use sflo-waydriver to decide which subscriptions we can retire. Allow up to eight levels of follow-up. Make no changes.
+```
+
 ## Skills
 
 | Skill | Use independently for |
