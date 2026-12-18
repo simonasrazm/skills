@@ -32,6 +32,13 @@ Compare each branch separately. When a rule used to cover everyone, split the ol
   Major repair → workshop
 ```
 
+In a visual medium, draw the relationship itself. Give yourself the full drawing capabilities of the medium. Represent the underlying information visually. Let the reader see quantities, relationships and changes directly. Avoid restricting the design to predefined shapes or templates. A requested visual can carry the change in place of a text diff.
+
+- **Comparison.** Line up like values on the same scale. Show the common set once and put exact differences beside it. Use one mark per item only when the count is known. Equal totals alone do not prove the same items.
+- **Process.** Trace one recognizable object through the scene. Draw the people, tools or places involved, keep them in the same positions across views and show where the object waits, moves or stops. Label the condition at the handoff. Separate later observations from earlier events.
+
+Give the drawing room. Use short labels and consistent color to guide attention. Remove decorative panels and badges. Cover the caption. Can the reader still see what changed, what stayed fixed and what remains unknown? At narrow widths reflow the drawing instead of shrinking the labels.
+
 Align alternatives by their consequential differences. Use only necessary views. Follow explicit user formats and required destination templates over generic skill defaults.
 
 Reserve supporting prose for reasons, qualifications or actions the views cannot convey. Keep essential meaning visible without interaction. Use actual media for appearance or motion. Without a baseline, show the current relationship or conclusion. Use tools suited to the medium.
