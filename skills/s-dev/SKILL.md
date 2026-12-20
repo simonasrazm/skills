@@ -17,6 +17,8 @@ Build in vertical slices. For code, repeat this cycle:
 2. Implement that behavior through its required layers and run the check to establish the pass.
 3. Use that working slice to choose the next behavior test.
 
+For code, apply [behavior checks](references/change-confidence.md#behavior-checks).
+
 Pair each edit with its check in one tool invocation when sequential execution is supported; inspect the result before the next cycle.
 
 When a failure cannot be represented in an executable test, establish the corresponding observable falsifier. Refactor only while established behavior stays proven. When a rule repeats or already varies, keep it behind one local seam. Share only decisions that must change together. Avoid speculative layers and generic abstractions.

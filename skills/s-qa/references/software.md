@@ -11,3 +11,5 @@ When implementation supplies mutation or diff-based CRAP evidence, verify its so
 Match exit status to the expected outcome, including rejection.
 
 Trace supported callers. Check for dead code across public, dynamic, configured, build and recovery paths. Verify both removal and retained behavior.
+
+Challenge a plausible violation of the user request or domain rule that other checks could miss. For stateful behavior, look for a missing transition by varying prior state and checking the next observable effect. Verify that a retained test fails for the intended reason and accepts a conforming control. Distinguish invalid fixtures and wrong assertions from product defects. A temporary QA probe can establish current behavior but cannot by itself establish regression protection.

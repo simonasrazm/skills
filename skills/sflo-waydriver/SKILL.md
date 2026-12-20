@@ -35,6 +35,8 @@ When previous SFLO project knowledge exists, read [migration](references/migrati
 
 Acceptance checks the beneficiary’s intended result, not only properties of the deliverable. When the request sets a comparative quality target, retain that target and obtain relevant comparison evidence; passing functional or presentation checks does not establish it. Exercise the behavior or responsibility moved by a change through normal use; supplied facts and substitute paths establish only the behavior they cover. Unobserved benefit or superiority remains unverified.
 
+For software changes, apply [regression protection](references/software.md).
+
 ## Follow findings through
 
 Test each material question or hypothesis in its current context. Track evidence or a demonstrated blocker per test and environment, even when no change follows.
