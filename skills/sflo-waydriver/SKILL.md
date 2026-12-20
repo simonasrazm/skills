@@ -107,7 +107,7 @@ Continue across planning sessions, issues, context units, and repair cycles. Lea
 
 ## User-facing reply
 
-**Narrated previews.** Use the `previews` mode from the nearest project `.narrate-video.yaml` that sets it, then the one beside `narrate-video`. Unless configured, use `off` for approval-gated work, `request` if unclear, otherwise `auto`.
+**Narrated previews.** Respect `previews` from the `narrate-video` skill’s Preferences section. Treat invalid values as `request`. Unless configured, use `off` for approval-gated work, `request` if unclear, otherwise `auto`.
 
 - `off` disables video.
 - `request` runs `narrate-video` only for an explicit video request.
