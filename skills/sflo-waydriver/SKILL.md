@@ -99,6 +99,10 @@ Read [authority and blockers](references/authority-and-blockers.md) before a con
 
 For repository changes, carry the agreed delivery endpoint into acceptance: local changes, a commit, a pushed branch or a pull request. Resolve it from the request and project policy; ask when the remaining choice changes what may be published. When delivery includes Git publication, apply [Git delivery](references/git-delivery.md) and complete it after candidate acceptance.
 
+Before scaling up repeated launches, compare resources before and after one isolated trial. Check likely side effects beyond the task folder, including child processes and system caches where relevant. Pause the batch until unexpected residue is explained or prevented.
+
+Reuse a task-owned process with fresh isolated contexts when the test permits. When each launch matters, use disposable instances. Close gracefully even on failure, await exit and recheck after the batch. Remove only resources verified as task-owned. Timing alone cannot establish ownership.
+
 Clean up task-created temporary resources when their purpose ends. Before creating or keeping a recovery copy, verify whether its exact content is recoverable from the existing version history for those files; use verified history and remove task-created redundant copies.
 
 When improving a reusable skill or process, verify the behavior beyond the original incident or establish why no change is warranted.
