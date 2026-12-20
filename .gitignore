@@ -9,3 +9,6 @@ __pycache__/
 
 # Maintainer documentation belongs in the private project-records home.
 docs
+
+# Private voice and preview preferences
+.narrate-video.yaml

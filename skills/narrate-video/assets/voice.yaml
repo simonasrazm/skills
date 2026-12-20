@@ -1,14 +1,11 @@
 default: system default
+en: {engine: kokoro, model: 82M-v1.0, precision: int8, voice: am_michael}
+# lt: {voice: lt_LT-ingute-medium, speed: 1.15}  # Piper Ingutė
+
+# Phonon Micah was about 6× faster than Kokoro Michael. Both sounded very similar in quality.
+# en-US: {engine: phonon, model: phonon-31m-en, precision: q8, voice: Micah}
 
 # Match the spoken locale, then language, then default. Speed is a multiplier.
 # lt-LT: {voice: com.apple.voice.Ona.premium, speed: 1.15}  # macOS
 # en-US: Microsoft Zira Desktop       # Windows (System.Speech)
-
-# Linux / Kubernetes · Piper at 15% faster than each voice's normal pace
-# lt-LT: {voice: lt_LT-reginute1-medium, speed: 1.15}
-# en-US: {voice: en_US-lessac-high, speed: 1.15}
-
-# Supertonic 3
-# en-US: {voice: M1, speed: 1.0, total_steps: 12}
-# en-US: F1
-# lt-LT: F1
+# en-US: {voice: en_US-lessac-high, speed: 1.15}  # Piper

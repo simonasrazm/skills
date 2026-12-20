@@ -43,25 +43,11 @@ The complete bundle includes SFLO Waydriver and its execution, review and discov
 
 ### Narrate Video
 
-Use `narrate-video` on its own or through SFLO. For setup, ask your agent “Configure Narrate Video with my installed voices and test a short clip.” A typical setup uses FFmpeg, ffprobe, local speech and a way to review picture and sound.
-
-[SFLO](skills/sflo-waydriver/SKILL.md#user-facing-reply) decides when to make a preview. Set `previews: auto`, `previews: request` or `previews: "off"` in `.narrate-video.yaml`.
-
-| Mode | Default context | When a video is made |
-|---|---|---|
-| `auto` | Ordinary use | On request, or when a narrated preview would help the user understand, decide, or act. |
-| `request` | Unclear environment | Only for an explicit video request. “Explain the change” leaves the format open. |
-| `off` | Approval-gated work | Disabled in SFLO. |
-
-At setup, report missing tools once. Rendering never installs dependencies. SFLO keeps at most one disposable preview in each work folder, such as `.scratch/<slug>/` or `.scratch/.sflo/NN-<slug>/`. Chats working on the same slug share that preview. Keep lasting deliverables separate.
-
-The [voice settings](skills/narrate-video/assets/voice.yaml) default to the system voice. Set `.narrate-video.yaml` beside the installed skill or override it in a project folder. For containers, provision runtimes and models separately and mount the settings if needed.
-
-[Supertonic 3](https://github.com/supertone-oss-archive/supertonic) supports English and Lithuanian. The project is archived and support has ended. For Lithuanian with Piper, include the stress dictionary. For `speed: 1.15`, divide the model’s [length scale](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md) by 1.15.
-
-Adapted from [Lucas Meijer’s Narrated Video](https://github.com/lucasmeijer/lucas-skills/tree/main/skills/narrated-video).
+Set `previews` in [Narrate Video preferences](skills/narrate-video/SKILL.md#preferences) to `auto`, `request` or `"off"` to control [SFLO previews](skills/sflo-waydriver/SKILL.md#user-facing-reply).
 
 ## Install
+
+When installing or updating Narrate Video, ask your agent to follow [INSTALL.md](INSTALL.md).
 
 Install the complete bundle for Codex and other compatible agents:
 
