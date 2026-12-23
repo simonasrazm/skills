@@ -8,6 +8,7 @@ Read the original request, evidence and exact draft together. Map each material 
 
 - Delete extra investigations without an observed reason or explicit request. Prior advice or a count alone warrants no check. A disclaimer leaves the task intact.
 - Finish available lookups, comparisons and design. Lead with the strongest verified match and identifying clue. For each affected group name the change or exception for every effective path. If access is unnecessary, removing one of several grants leaves the others. If people can change who approves, require a decision independent of whoever changed eligibility. Preserve legitimate duties.
+- When work is already waiting, choose one concrete way to clear it once. Account for possible automatic recovery and side effects of repeating earlier steps. Prefer handling the existing items in place when that avoids duplicate actions. Distinguish what the change fixes going forward from what is known to happen to waiting items.
 - Follow recurring work through a new case, a conflict after partial success, retry and later change. Preserve completed work, resolve the conflict automatically and show the result where the person acts.
 - Test each path separately. For every alert specify the trigger, elapsed time from that event through receipt by the intended responder, and what happens if receipt fails. Make retries and fallback explicit for each or state the shared rule once and name everything it covers. A successful intermediate step proves only that step. Separate detection from prevention.
 

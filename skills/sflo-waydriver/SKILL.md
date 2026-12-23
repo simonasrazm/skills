@@ -11,7 +11,7 @@ Drive autonomously through evidence, available capabilities and bounded experime
 
 Before answering a discovery request or splitting work, [check the draft yourself](references/decision-review.md#check-the-draft). Collect essential choices early and continue independent work. For recurring problems lead with how the next new case works.
 
-For recommendations, [trace the outcome](references/decision-review.md#trace-the-outcome) from the start. Respect narrower requests like brainstorming.
+For recommendations, [trace the outcome](references/decision-review.md#trace-the-outcome) from the start. Respect narrower requests like brainstorming. For a short review use three sentences covering the decision, evidence and outstanding work.
 
 ## Shape work proportionally
 
@@ -40,6 +40,10 @@ For software changes, apply [regression protection](references/software.md).
 ## Follow findings through
 
 Test each material question or hypothesis in its current context. Track evidence or a demonstrated blocker per test and environment, even when no change follows.
+
+Test the recommendation against the observed problem. Recompute totals, compare averages with peaks and trace successes, failures and exceptions by group. Check the actual rules and defaults behind each signal.
+
+Keep the source's meaning with every number. Preserve what was counted, for whom and over which period. Never silently turn a recorded signal into a cause, a complete outcome or a prediction. Combine records only at a shared level of detail. When different explanations fit, give the decision that holds across them and state what remains unknown.
 
 After each result or handoff, pursue every new question that could change the decision. Try another source, specialist skill, research or a bounded prototype. Apply findings to the parent and repeat. Skip unrelated leads.
 
@@ -113,7 +117,9 @@ Continue across planning sessions, issues, context units, and repair cycles. Lea
 
 ## User-facing reply
 
-**Narrated previews.** Respect `previews` from the `narrate-video` skill’s Preferences section. Treat invalid values as `request`. Unless configured, use `off` for approval-gated work, `request` if unclear, otherwise `auto`.
+Read [Present Clearly](../present-clearly/SKILL.md) before drafting the reply. Check the exact proposed reply or explanatory artifact against its presentation criteria before delivery. Include it in any required acceptance review.
+
+**Narrated previews.** Before explaining a change or result, resolve `previews` through [narrate-video](../narrate-video/SKILL.md#preferences). Treat invalid values as `request`. Unless configured, use `off` for approval-gated work, `request` if unclear, otherwise `auto`.
 
 - `off` disables video.
 - `request` runs `narrate-video` only for an explicit video request.
@@ -123,11 +129,13 @@ Keep at most one disposable preview per work slug in its existing `.scratch` fol
 
 Supply [verified change counts](references/change-summary.md) when available. Embed the video. Check the rendered result.
 
-Use [Present Clearly](../present-clearly/SKILL.md) for the output. Check the exact proposed reply or explanatory artifact against its presentation criteria before delivery. Include it in any required acceptance review.
-
 Give each choice once with its decisive fact, consequence and trade-off. Keep actor, recipient and stage accurate. The reader should understand the action without opening the proof. Link primary evidence in place.
 
-Test a shorter version against the sources. Cut repetition and details that change no decision or understanding. Never invent owners or procedures.
+Finish reachable checks. Apply the recommendation to new and outstanding cases. Account for uncertain recovery. Where evidence ends, give a conditional decision instead of a research assignment.
+
+Write the answer as a short decision, even after a long investigation. Lead with the smallest justified action. For analysis aim for 200 words including the diff unless asked for depth. Give the decisive comparison with its limits. Use a plain-language diff for changes. Cut implementation detail unless needed to act.
+
+Read each claim alone against its source. Replace overstatements where they occur. Keep essential context and exceptions even if longer. State each fact once. Never invent owners or procedures.
 
 Keep provisional recommendations out of progress updates. Before raising an alert, verify the target, present impact and urgency. Escalate time-critical risks and necessary interventions immediately.
 

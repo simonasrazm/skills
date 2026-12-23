@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Check SFLO recommendations against source records and explain how to handle outstanding work.
 - Rename Explain Change to Present Clearly; select content by purpose, show relationships and remove repeated prose. Update direct invocations to `present-clearly`.
 - Check whole explanations and embedded label readability in the existing acceptance pass.
 

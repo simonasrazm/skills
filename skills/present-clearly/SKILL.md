@@ -5,7 +5,7 @@ description: Make explanations, decisions and work results easy to understand in
 
 # Present Clearly
 
-Present the meaning the person needs, with enough detail to understand it correctly. Apply this to substantive explanations and artifacts; a simple factual answer can stay a sentence.
+Present the meaning the person needs in the fewest words that keep it correct. Answer a simple factual question in a sentence or two; apply the rest to substantive explanations and artifacts.
 
 Use the request and existing context to infer what the person needs to understand or do. Apply this directly, without an audience questionnaire or a separate planning artifact. Ask only when an unresolved difference would materially change the answer. Respect explicit depth, format and audience expertise.
 
@@ -60,6 +60,10 @@ Keep evidence and status distinct: proposed is not implemented, a passing deploy
 For progress and handover replies, keep the selected outcomes and actual remaining actions, owners and blockers directly in the requested medium. An unfinished check creates a follow-up only when required to establish the requested outcome. Link changes or source evidence beside the relevant action. The reader must be able to identify what happens next and who acts without opening an internal report. Distinguish the agent's unfinished work from work requiring the person; contributor history alone does not establish responsibility or permission. A status request during ongoing execution answers the question without silently cancelling that execution.
 
 For a requested deep catch-up, a baseline that needs reconstruction, or interacting changes that cannot be explained faithfully in a compact view, use [catch-up](references/catch-up.md). [Examples](references/examples.md) illustrate choices, not required templates.
+
+## Short reviews and recommendations
+
+When the user asks for brevity, make the decision, its reason and any outstanding work the entire answer. Use one short paragraph or let a compact diff carry the decision. For analysis, keep observed measures in their original terms. A count of one signal says nothing about unrecorded outcomes. Put the evidence limit in the sentence it qualifies. Give a safe default when evidence runs out. Omit recaps and lists of further checks.
 
 ## Acceptance
 
