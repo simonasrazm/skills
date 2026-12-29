@@ -7,9 +7,9 @@ methods. Tool type irrelevant; diagnostic value decides.
 
 ## Loop
 
-1. Inspect evidence. Find highest-value gap.
+1. Locate the reported failure in time or state. Compare across its boundary. Filter at source. Expand only where it changes the decision.
 2. Hypotheses: support + contradiction.
-3. Run permitted discriminating probe.
+3. Trace the effect through the next user action. Before declaring impact, test the highest-cost plausible failure against a working control on safe disposable inputs. For historical events, check contemporaneous independent records and quantify how much the cause explains. Keep a rerunnable check.
 4. Evidence chain proves cause; otherwise unresolved.
 5. Evidence-backed cause -> targeted fix recommendation.
 6. Send artifact. REVISE -> resolve all objections together.
