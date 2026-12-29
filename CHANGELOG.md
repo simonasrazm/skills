@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add Experiment 0.1.0 for bounded trials, matched comparisons and funding decisions. SFLO Waydriver routes these requests to Experiment and handles lookups directly.
 - Check SFLO recommendations against source records and explain how to handle outstanding work.
 - Rename Explain Change to Present Clearly; select content by purpose, show relationships and remove repeated prose. Update direct invocations to `present-clearly`.
 - Check whole explanations and embedded label readability in the existing acceptance pass.

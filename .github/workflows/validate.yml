@@ -23,3 +23,4 @@ jobs:
       - run: bun utilities/validation/release-catalog.ts
       - run: bun test ./utilities/validation/release-catalog.test.ts
       - run: bun test ./skills/sflo-waydriver/scripts/change-summary.test.ts
+      - run: python3 -B -m unittest discover -s skills/experiment/scripts

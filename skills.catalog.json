@@ -116,6 +116,13 @@
       "version": "0.1.0"
     },
     {
+      "name": "experiment",
+      "path": "skills/experiment",
+      "maturity": "arena",
+      "releaseUnit": "experiment",
+      "version": "0.1.0"
+    },
+    {
       "name": "narrate-video",
       "path": "skills/narrate-video",
       "maturity": "arena",
@@ -176,6 +183,10 @@
       "members": [
         "retrospective"
       ]
+    },
+    "experiment": {
+      "version": "0.1.0",
+      "members": ["experiment"]
     },
     "narrate-video": {
       "version": "0.1.0",

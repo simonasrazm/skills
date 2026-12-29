@@ -14,6 +14,7 @@ Skills for Software (or any work) Factory, deep diagnosis, hard decisions and ve
 | [Dig Deeper Probe](skills/dig-deeper-probe/) | Reproduce failures and run controlled experiments when observation is not enough. Install tools with consent or within your established execution boundary | `2.0.1` |
 | [Fast Shot](skills/fast-shot/) | Get a moderately better result from a weak prompt through a lighter, much faster Smart Shot | `0.1.0` |
 | [Retrospective](skills/retrospective/) | Find why skills and workflows fell short. Suggest evidence-backed improvements for future work. | `0.1.0` |
+| [Experiment](skills/experiment/) | Test explanations, compare alternatives and decide when to stop. Experimental. | `0.1.0` |
 | [Narrate Video](skills/narrate-video/) | Explain a subject or show a change in a short narrated video. Optional, experimental. | `0.1.0` |
 | [Slop Sweep](skills/slop-sweep/) | Remove unjustified filler and complexity from prose, plans, interfaces or code; repair presentation when authorized. | `1.0.1-rc.2` |
 | [Security Check](skills/security-check/) | First line for the security risks. Use linters, scanners and other means for any professional delivery. | `1.0.1-rc.2` |
@@ -39,7 +40,7 @@ These also work independently, but are meant for the factory
 
 Retrospective uses Present Clearly for its findings and recommendations. Both are included in the bundle.
 
-The complete bundle includes SFLO Waydriver and its execution, review and discovery skills.
+The complete bundle includes SFLO Waydriver and its execution, review and discovery skills. SFLO Waydriver calls [Experiment](skills/experiment/) for trials, competing explanations and evidence of improvement. Install both together for this workflow. You can also invoke Experiment directly.
 
 ### Narrate Video
 
