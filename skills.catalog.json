@@ -121,6 +121,13 @@
       "maturity": "arena",
       "releaseUnit": "narrate-video",
       "version": "0.1.0"
+    },
+    {
+      "name": "generalize",
+      "path": "skills/generalize",
+      "maturity": "arena",
+      "releaseUnit": "generalize",
+      "version": "0.1.0"
     }
   ],
   "releaseUnits": {
@@ -173,6 +180,10 @@
     "narrate-video": {
       "version": "0.1.0",
       "members": ["narrate-video"]
+    },
+    "generalize": {
+      "version": "0.1.0",
+      "members": ["generalize"]
     }
   }
 }
