@@ -23,6 +23,8 @@ Acceptance preserves the requested outcome and consequential meaning, including 
 
 Apply [autonomous discovery](../s-waydriver/references/discovery.md) to consequential choices, including those introduced by the work itself.
 
+**Comparisons and reusable fixes.** Reuse Smart Shot’s finding if it settles the decision. For a direct edit, a recheck, a like-for-like comparison or a settled rule and scope, proceed directly. Keep [Generalize](../generalize/SKILL.md) closed by default. Open it only to resolve which responsibilities correspond across unlike systems, what practice to borrow, or which cases share a failure and need the same fix. If unavailable, use the [transfer checks](references/decision-review.md#transfer-a-practice-or-repair).
+
 Read required guidance in bounded sections and recover truncated passages.
 
 Treat work as a well-defined task when the request or verified evidence makes the action clear, authority is established and the result can be verified as one unit. Claim [one ticket](../s-waydriver/references/tracker.md#well-defined-tasks) before implementation. Batch reads for the current role and applicable risks. For software, use `s-dev` then fresh `s-qa`. Limit the handoff to the request, constraints, frozen candidate, relevant paths, checks and proposed reply. Close once the ticket holds independent acceptance and reproducible evidence, including the reviewer’s exact probe and result.

@@ -14,6 +14,12 @@ constraints, outputs, and relative or aspirational targets.
 1. **Resolve:** classify clauses into an intent graph. Infer only supported outcomes;
    label consequential uncertainty. Capture affirmative requests or suggestions to
    use named specialists as required topology—a floor, never the complete roster.
+   Resolve a single example, a stated rule or a settled comparison directly.
+   Keep [Generalize](../generalize/SKILL.md) closed unless you can name both
+   the cases to connect and an outcome or acceptance check that depends on
+   inferring the connection. Only then read it before partitioning. Carry the
+   shared method, its limit and the changed decision into the brief. If unavailable,
+   check the proposed method against each case and a near miss yourself.
 2. **Partition:** apply isolation rules before grouping, sequence one-way
    dependencies, and share discovery only when the grouping test passes.
 3. **Discover:** recursively compile a domain graph per isolated intent/group. Stop

@@ -32,3 +32,7 @@ Follow a real case beyond the named system through callbacks, queues and recipie
 Keep the original passages, tables and diagrams with the question they answer. Verify proof links against the exact claims in the reply. When proof is requested, link each claim directly to the primary source or a safe local excerpt. Include the relevant counts, exclusions and calculations. Never link secrets or signed URLs.
 
 Read the answer as the recipient. Can you identify each choice, reason, tradeoff and first action without opening a link? A shortlist should support selection. A change proposal needs exact targets. Restore missing context, finish feasible checks and stop when no material gap remains.
+
+## Transfer a practice or repair
+
+Use the match from discovery while its evidence holds. If missing, map each side independently and pair only corresponding responsibilities. Check for the same failure locally before borrowing a remedy. For a reusable fix, test a second affected case and a similar case that should stay unchanged. Flag missing evidence and preserve the original constraints.
